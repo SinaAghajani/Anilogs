@@ -17,7 +17,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "AniLogs | وبلاگ معرفی حیوانات",
+  title: "قلعه حیوانات",
   description: "وبلاگ معرفی حیوانات برای کودکان",
 };
 

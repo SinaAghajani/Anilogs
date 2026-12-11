@@ -15,7 +15,6 @@ export default function Footer() {
         shadow-xl
       "
     >
-
       <div
         className="
           mx-auto
@@ -27,15 +26,10 @@ export default function Footer() {
           md:grid-cols-4
         "
       >
-
         {/* معرفی سایت */}
 
         <div>
-
-          <h2 className="text-2xl font-black">
-            🐾 AniLogs
-          </h2>
-
+          <h2 className="text-2xl font-black">🐾 AniLogs</h2>
 
           <p
             className="
@@ -44,57 +38,34 @@ export default function Footer() {
               text-green-100
             "
           >
-            وبلاگ معرفی حیوانات اهلی و وحشی.
-            جایی برای شناخت دنیای شگفت انگیز موجودات زنده.
+            وبلاگ معرفی حیوانات اهلی و وحشی. جایی برای شناخت دنیای شگفت انگیز
+            موجودات زنده.
           </p>
-
-
         </div>
-
-
-
 
         {/* لینک های سایت */}
 
         <div>
-
-          <h3 className="mb-5 text-xl font-bold">
-            دسترسی سریع
-          </h3>
-
+          <h3 className="mb-5 text-xl font-bold">دسترسی سریع</h3>
 
           <ul className="space-y-3 text-green-100">
-
-
             <li>
-              <Link
-                href="/"
-                className="transition hover:text-orange-400"
-              >
+              <Link href="/" className="transition hover:text-orange-400">
                 خانه
               </Link>
             </li>
 
-
             <li>
-              <Link
-                href="/blog"
-                className="transition hover:text-orange-400"
-              >
+              <Link href="/blog" className="transition hover:text-orange-400">
                 بلاگ
               </Link>
             </li>
 
-
             <li>
-              <Link
-                href="/about"
-                className="transition hover:text-orange-400"
-              >
+              <Link href="/about" className="transition hover:text-orange-400">
                 درباره ما
               </Link>
             </li>
-
 
             <li>
               <Link
@@ -104,29 +75,15 @@ export default function Footer() {
                 تماس با ما
               </Link>
             </li>
-
-
           </ul>
-
-
         </div>
-
-
-
-
 
         {/* دسته بندی ها */}
 
         <div>
-
-          <h3 className="mb-5 text-xl font-bold">
-            حیوانات
-          </h3>
-
+          <h3 className="mb-5 text-xl font-bold">حیوانات</h3>
 
           <ul className="space-y-3 text-green-100">
-
-
             <li>
               <Link
                 href="/domestic-animals"
@@ -135,7 +92,6 @@ export default function Footer() {
                 🐕 حیوانات اهلی
               </Link>
             </li>
-
 
             <li>
               <Link
@@ -146,50 +102,26 @@ export default function Footer() {
               </Link>
             </li>
 
-
             <li>
-              <Link
-                href="/blog"
-                className="transition hover:text-orange-400"
-              >
+              <Link href="/blog" className="transition hover:text-orange-400">
                 📰 مقالات
               </Link>
             </li>
-
-
           </ul>
-
-
         </div>
-
-
-
-
-
 
         {/* ارتباط */}
 
         <div>
-
-          <h3 className="mb-5 text-xl font-bold">
-            ارتباط با ما
-          </h3>
-
-
+          <h3 className="mb-5 text-xl font-bold">ارتباط با ما</h3>
 
           <p className="leading-8 text-green-100">
-
             📧 ایمیل:
             <br />
             info@anilogs.com
-
           </p>
 
-
-
           <div className="mt-5 flex gap-3">
-
-
             <span
               className="
                 rounded-full
@@ -202,7 +134,6 @@ export default function Footer() {
             >
               📷
             </span>
-
 
             <span
               className="
@@ -217,7 +148,6 @@ export default function Footer() {
               ▶️
             </span>
 
-
             <span
               className="
                 rounded-full
@@ -230,19 +160,9 @@ export default function Footer() {
             >
               💬
             </span>
-
-
           </div>
-
-
         </div>
-
-
       </div>
-
-
-
-
 
       {/* پایین فوتر */}
 
@@ -256,10 +176,8 @@ export default function Footer() {
           text-green-200
         "
       >
-        © {new Date().getFullYear()} AniLogs | وبلاگ معرفی حیوانات، تمامی حقوق محفوظ است.
+        © {new Date().getFullYear()} 🐾 قلعه حیوانات، تمامی حقوق محفوظ است.
       </div>
-
-
     </footer>
   );
 }

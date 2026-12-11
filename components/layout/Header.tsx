@@ -9,7 +9,7 @@ export default function Header() {
       className="
         sticky
         top-4
-        z-[999]
+        z-999
         mx-4
         rounded-3xl
         border
@@ -42,7 +42,7 @@ export default function Header() {
           "
         >
           <span className="hidden sm:inline">
-            🐾 AniLogs | وبلاگ معرفی حیوانات
+            🐾 قلعه حیوانات
           </span>
 
           <span className="sm:hidden">🐾 AniLogs</span>
